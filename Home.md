@@ -1,4 +1,4 @@
-#Nombre del grupo: Phonen
+# Nombre del grupo: Phonen
 ## Proyecto : FitGuide
 # Perfil de los integrantes del equipo
 ## Leonel Steven Londoño
