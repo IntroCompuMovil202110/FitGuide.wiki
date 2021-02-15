@@ -14,3 +14,6 @@ Mi nombre es Leonel Steven Londoño Londoño, tengo 20 años de edad, nací en B
 
 Soy Nicolás Camacho Plazas y estoy en noveno semestre de ingeniería de sistemas. Cursé el énfasis de Computación gráfica y estoy en proceso de 
 terminar el de construcción de software. Me gusta aprender sobre sistemas distribuidos y la programación de código eficiente. Disfruto del cine, los videojuegos, el aire libre y la música.  
+
+# Entregables
+
