@@ -28,7 +28,7 @@ Actualmente soy estudiante de Ingeniería de Sistemas en noveno semestre. He rea
 
 ![](https://pbs.twimg.com/profile_images/1296170074320052224/hUq3Oobv_400x400.jpg)
 
-Mi nombre es Erika Alejandra, tengo 20 años, soy estudiante de noveno semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, hago énfasis en Redes y Sistemas distribuidos, estudio sistemas debido a mi gusto por la programación en general y al diseño web, me apasiona aprender nuevos idiomas, una de mis mayores metas en convertirme en políglota, me gustan los osos perezosos y administro una cuenta en Instagram dando información sobre como ayudar a esta especie en peligro y muchas veces olvidada, en mis tiempos libres me gusta aprender nuevas cosas y hacer ejercicio en casa. 
+Mi nombre es Erika Alejandra, tengo 20 años, soy estudiante de noveno semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, hago énfasis en Redes y Sistemas distribuidos, estudio sistemas debido a mi gusto por la programación en general y al diseño web, me apasiona aprender nuevos idiomas, una de mis mayores metas en convertirme en políglota.
 
 # Entregables
 * Diagrama Clases
