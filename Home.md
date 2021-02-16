@@ -15,5 +15,10 @@ Mi nombre es Leonel Steven Londoño Londoño, tengo 20 años de edad, nací en B
 Soy Nicolás Camacho Plazas y estoy en noveno semestre de ingeniería de sistemas. Cursé el énfasis de Computación gráfica y estoy en proceso de 
 terminar el de construcción de software. Me gusta aprender sobre sistemas distribuidos y la programación de código eficiente. Disfruto del cine, los videojuegos, el aire libre y la música.  
 
+## Daniela Cortes Antonio
+<img src="https://avatars.githubusercontent.com/u/25550696?s=400&u=123289e66616d4e38170fb21410c831f8e2aa3b6&v=4" width="250" height="250" />
+
+Soy Daniela Cortes Antonio estudiante de ingeniería de sistemas de noveno semestre y tengo 21 años. Realicé el énfasis el computación gráfica y actualmente estoy realizando el de construcción de software, hago parte del capítulo Javeriano ACM y soy inductora de la facultad de ingeniería desde quinto semestre.😄
+
 # Entregables
 
