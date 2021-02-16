@@ -22,6 +22,6 @@ Soy Daniela Cortes Antonio estudiante de ingeniería de sistemas de noveno semes
 
 # Entregables
 ## Diagrama de Casos de Uso (Inicial)
-<img src="https://drive.google.com/drive/u/0/folders/1JuW0N6gcQMWXzI1ENT3-BmlXQHi-WiTl/Initial - Class Diagram.png">
+<img src="https://drive.google.com/uc?id=1n18WEvL-C-AIr00nHyRgRmwtsazRKs1E">
 ## Diagrama de clases (Incial)
 
