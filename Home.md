@@ -23,17 +23,12 @@ Soy Daniela Cortes Antonio estudiante de ingeniería de sistemas de noveno semes
 ## Mateo Florido Sanchez
 <img src="https://avatars.githubusercontent.com/u/32885896?s=460&u=1a09ea168acb55e59ff98095b859e9b6ddc5adde&v=4" width="250" height="250" />
 
-Soy actualmente estudiante de Ingenieria de Sistemas en noveno semestre. He realizado enfasis en Computacion Grafica y Construccion de Software; asi mismo, soy miembro del Capitlo Javeriano ACM.
-
+Actualmente soy estudiante de Ingeniería de Sistemas en noveno semestre. He realizado énfasis en Computación Grafica y Construcción de Software; así mismo, soy miembro del Capitulo Javeriano ACM. Trabajo usualmente en Rust, C y Lua. Me gusta la Arquitectura de Software, los Sistemas Distribuidos, Linux Kernel y la F1.
 
 
 # Entregables
-
-* Diagrama Clases
-
+⋅⋅* Diagrama Clases
 <img src="https://drive.google.com/uc?id=1n18WEvL-C-AIr00nHyRgRmwtsazRKs1E"/>
-
-* Diagrama Casos de Uso
-
+⋅⋅* Diagrama Casos de Uso
 <img src="https://drive.google.com/uc?id=1EIuCcrmJPtyPQK_Ww0a44UbJuFW3uOMM"/>
 
