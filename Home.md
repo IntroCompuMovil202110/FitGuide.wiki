@@ -25,7 +25,7 @@ Soy Daniela Cortes Antonio estudiante de ingeniería de sistemas de noveno semes
 
 Actualmente soy estudiante de Ingeniería de Sistemas en noveno semestre. He realizado énfasis en Computación Grafica y Construcción de Software; así mismo, soy miembro del Capitulo Javeriano ACM. Trabajo usualmente en Rust, C y Lua. Me gusta la Arquitectura de Software, los Sistemas Distribuidos, Linux Kernel y la F1.
 ## Erika Alejandra González
-
+<img src="https://avatars.githubusercontent.com/u/48541107?s=460&u=122e56eda9c2068ec6fac5e7558e1d5cca237685&v=4" width="250" height="250" />
 Mi nombre es Erika Alejandra, tengo 20 años, soy estudiante de noveno semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, hago énfasis en Redes y Sistemas distribuidos, estudio sistemas debido a mi gusto por la programación en general y al diseño web, me apasiona aprender nuevos idiomas, una de mis mayores metas en convertirme en políglota.
 
 # Entregables
