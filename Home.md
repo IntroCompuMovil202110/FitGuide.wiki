@@ -5,7 +5,7 @@
 
 ![](https://github.com/LeonelStevenLondono/assets/blob/master/leo.jpg)
 
-Mi nombre es Leonel Steven Londoño Londoño, tengo 20 años de edad, nací en Bogotá, estoy en 9 semestre de ingeniería de sistemas, con énfasis en redes y sistemas distribuidos y con complementaria en el departamento de lenguas. Me gusta mucho el deporte, realizar actividades al aire libre y también me gusta mucho conocer lugares nuevos.
+Mi nombre es Leonel Steven Londoño Londoño, tengo 20 años de edad, nací en Bogotá, estoy en noveno semestre de ingeniería de sistemas, con énfasis en redes y sistemas distribuidos y con complementaria en el departamento de lenguas. Me gusta mucho el deporte, realizar actividades al aire libre y también me gusta mucho conocer lugares nuevos.
 
 ## Nicolás Camacho Plazas
 
@@ -24,7 +24,11 @@ Soy Daniela Cortes Antonio estudiante de ingeniería de sistemas de noveno semes
 <img src="https://avatars.githubusercontent.com/u/32885896?s=460&u=1a09ea168acb55e59ff98095b859e9b6ddc5adde&v=4" width="250" height="250" />
 
 Actualmente soy estudiante de Ingeniería de Sistemas en noveno semestre. He realizado énfasis en Computación Grafica y Construcción de Software; así mismo, soy miembro del Capitulo Javeriano ACM. Trabajo usualmente en Rust, C y Lua. Me gusta la Arquitectura de Software, los Sistemas Distribuidos, Linux Kernel y la F1.
+## Erika Alejandra González
 
+![](https://pbs.twimg.com/profile_images/1296170074320052224/hUq3Oobv_400x400.jpg)
+
+Mi nombre es Erika Alejandra, tengo 20 años, soy estudiante de noveno semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, hago énfasis en Redes y Sistemas distribuidos, estudio sistemas debido a mi gusto por la programación en general y al diseño web, me apasiona aprender nuevos idiomas, una de mis mayores metas en convertirme en políglota, me gustan los osos perezosos y administro una cuenta en Instagram dando información sobre como ayudar a esta especie en peligro y muchas veces olvidada, en mis tiempos libres me gusta aprender nuevas cosas y hacer ejercicio en casa. 
 
 # Entregables
 ⋅⋅* Diagrama Clases
