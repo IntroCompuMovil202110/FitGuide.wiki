@@ -29,9 +29,11 @@ Actualmente soy estudiante de Ingeniería de Sistemas en noveno semestre. He rea
 
 Mi nombre es Erika Alejandra, tengo 20 años, soy estudiante de noveno semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, hago énfasis en Redes y Sistemas distribuidos, estudio sistemas debido a mi gusto por la programación en general y al diseño web, me apasiona aprender nuevos idiomas, una de mis mayores metas en convertirme en políglota.
 
-# Entregables
-* Diagrama Clases
-<img src="https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/ClassDiagram.jpg"/>
-* Diagrama Casos de Uso
-<img src="https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/UseCaseDiagram.png"/>
+# Entrega 1
+1. _**Acá**_ se puede encontrar la presentación de propuesta y el Lean Canvas.
+1. Item 1
+1. Item 2
+1. Item 3
+   1. Item 3a
+   1. Item 3b
 
