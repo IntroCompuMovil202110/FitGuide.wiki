@@ -7,7 +7,7 @@
 1. Se puede acceder a la carpeta con todos los Mockup de la UI _**[acá](https://github.com/IntroCompuMovil202110/FitGuide/tree/main/docs/mockups)**_.
    1. [Login]()
    1. [Register]()
-   1. [Logged Out]()
+   1. [Logged Out](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0001.jpg)
    1. [Start Activity]()
    1. [Running]()
    1. [Profile]()
