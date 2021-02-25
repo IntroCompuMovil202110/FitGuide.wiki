@@ -31,7 +31,7 @@ Mi nombre es Erika Alejandra, tengo 20 años, soy estudiante de noveno semestre 
 
 # Entregables
 * Diagrama Clases
-<img src="https://drive.google.com/uc?id=1n18WEvL-C-AIr00nHyRgRmwtsazRKs1E"/>
+<img src="https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/ClassDiagram.jpg"/>
 * Diagrama Casos de Uso
-<img src="https://drive.google.com/uc?id=1EIuCcrmJPtyPQK_Ww0a44UbJuFW3uOMM"/>
+<img src="https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/UseCaseDiagram.png"/>
 
