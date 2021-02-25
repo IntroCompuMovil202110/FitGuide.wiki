@@ -5,16 +5,22 @@
 1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/UseCaseDiagram.png)**_ a el diagrama de casos de uso.
 1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/ClassDiagram.jpg)**_ a el diagrama de clases.
 1. Se puede acceder a la carpeta con todos los Mockup de la UI _**[acá](https://github.com/IntroCompuMovil202110/FitGuide/tree/main/docs/mockups)**_.
-   1. [Login]()
-   1. [Register]()
+   1. [Login](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0006.jpg)
+   1. [Register](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0007.jpg)
    1. [Logged Out](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0001.jpg)
-   1. [Start Activity]()
-   1. [Running]()
-   1. [Profile]()
-   1. [Finish]()
-   1. [End Share]()
-   1. [Add Friend]()
-   1. [contacts]()
+   1. [Start Activity](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0015.jpg)
+   1. [Running](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0016.jpg)
+   1. [Profile](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0009.jpg)
+   1. [Edit Profile](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0010.jpg)
+   1. [Finish Activity](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0017.jpg)
+   1. [Share Activity](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0018.jpg)
+   1. [Feed](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0008.jpg)
+   1. [Friend Requests](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0005.jpg)
+   1. [Add Friend](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0003.jpg)
+   1. [List of Friends](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0002.jpg)
+   1. [contacts](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0011.jpg)
+   1. [Challenges](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0012.jpg)
+   1. [Challenge details](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0004.jpg)
 # Perfil de los integrantes del equipo
 ## Leonel Steven Londoño
 
