@@ -18,7 +18,7 @@
    1. [Friend Requests](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0005.jpg)
    1. [Add Friend](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0003.jpg)
    1. [List of Friends](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0002.jpg)
-   1. [contacts](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0011.jpg)
+   1. [Contacts](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0011.jpg)
    1. [Challenges](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0012.jpg)
    1. [Challenge details](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/FitGuide%20Mockups_page-0004.jpg)
 # Perfil de los integrantes del equipo
