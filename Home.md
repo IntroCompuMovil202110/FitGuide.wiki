@@ -32,7 +32,7 @@ Mi nombre es Erika Alejandra, tengo 20 años, soy estudiante de noveno semestre 
 # Entrega 1
 1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/Presentation.pdf)**_ para la presentación de propuesta y el Lean Canvas.
 1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/UseCaseDiagram.png)**_ para el diagrama de casos de uso.
-1. -**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/ClassDiagram.jpg)**_ para el diagrama de clases.
+1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/ClassDiagram.jpg)**_ para el diagrama de clases.
 1. Se puede acceder a la carpeta con todos los Mockup de la UI _**[acá](https://github.com/IntroCompuMovil202110/FitGuide/tree/main/docs/mockups)**_.
    1. [Login]()
    1. [Register]()
