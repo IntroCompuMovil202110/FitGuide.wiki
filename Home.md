@@ -1,9 +1,10 @@
 # Nombre del grupo: Phonen
 ## Proyecto: FitGuide
 # Entrega 1
-1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/Presentation.pdf)**_ a la presentación de propuesta y el Lean Canvas.
-1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/UseCaseDiagram.PNG)**_ a el diagrama de casos de uso.
-1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/ClassDiagram.jpg)**_ a el diagrama de clases.
+1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/Presentation.pdf)**_ a la presentación de propuesta.
+1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/UseCaseDiagram.PNG)**_ al diagrama de casos de uso.
+1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/ClassDiagram.jpg)**_ al diagrama de clases.
+1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/LeanCanvas.png)**_ al lean canvas.
 1. Se puede acceder a la carpeta con todos los Mockup de la UI _**[acá](https://github.com/IntroCompuMovil202110/FitGuide/tree/main/docs/mockups)**_.
    1. [Login](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/Login.png)
    1. [Register](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/Register.png)
