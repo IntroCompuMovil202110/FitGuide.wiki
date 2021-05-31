@@ -1,7 +1,7 @@
 # Nombre del grupo: Phonen
 ## Proyecto: FitGuide
 # Entrega 1
-1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/Presentation.pdf)**_ a la presentación de propuesta.
+1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/Presentacion.pdf)**_ a la presentación de propuesta.
 1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/UseCaseDiagram.PNG)**_ al diagrama de casos de uso.
 1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/ClassDiagram.jpg)**_ al diagrama de clases.
 1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/LeanCanvas.png)**_ al lean canvas.
