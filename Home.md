@@ -2,7 +2,7 @@
 ## Proyecto: FitGuide
 # Entrega 1
 1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/Presentation.pdf)**_ a la presentación de propuesta y el Lean Canvas.
-1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/UseCaseDiagram.png)**_ a el diagrama de casos de uso.
+1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/UseCaseDiagram.PNG)**_ a el diagrama de casos de uso.
 1. _**[Enlace](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/ClassDiagram.jpg)**_ a el diagrama de clases.
 1. Se puede acceder a la carpeta con todos los Mockup de la UI _**[acá](https://github.com/IntroCompuMovil202110/FitGuide/tree/main/docs/mockups)**_.
    1. [Login](https://github.com/IntroCompuMovil202110/FitGuide/blob/main/docs/mockups/Login.png)
